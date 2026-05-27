@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Attendance</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h2>Attendance Details</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>Subject</th>
+            <th>Attendance</th>
+        </tr>
+
+        {% for subject, value in data.items() %}
+
+        <tr>
+            <td>{{ subject }}</td>
+            <td>{{ value }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</div>
+
+</body>
+</html>
